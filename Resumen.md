@@ -12,7 +12,10 @@ Neo4j es una base de datos NoSQL orientada a grafos cuyo _lenguaje de consulta y
 
 | High Available Cluster | Casual Cluster |
 | -- | -- |
-| Compuesta por una instancia principal y cero o varias instancias secundarias que se comunican constantemente para coordinarse u obtener actualizaciones. Las acciones de escritura normalmente se hacen directamente sobre la instancia principal que conlleva a la propagación de estas acciones sobre ciertas instancias secundarias; en caso que la escritura se de sobre una secundaria (debe estar actualizada), ésta se propaga a la instancia principal, pero la escritura no será exitosa hasta que se escriba directamente sobre la instancia principal. En caso de que la principal deje de ser operativa las otra instancias votan de entre las secundarias por la nueva instancia principal. | A diferencia de las instancias empleadas en High Available Cluster aquí sus componentes son Core Servers que salvaguardan los datos y Read replicas que sirven para escalar la carga de trabajo de las operaciones de lectura. Es decir, dentro de los Core Servers se pueden realizar acciones de lectura y escritura mientras que en Read replicas son solo de lectura. |
+| Compuesta por una instancia principal y cero o varias instancias secundarias | Compuesta por Core Servers que salvaguardan los datos y Read replicas que sirven para escalar la carga de trabajo de las operaciones de lectura |
+| Las instancias se comunican constantemente para coordinarse u obtener actualizaciones  | Dentro de los Core Servers se pueden realizar acciones de lectura y escritura mientras que en Read replicas son solo de lectura. |
+| Las acciones de escritura normalmente se hacen directamente sobre la instancia principal que conlleva a la propagación de estas acciones sobre ciertas instancias secundarias; en caso que la escritura se de sobre una secundaria (debe estar actualizada), ésta se propaga a la instancia principal, pero la escritura no será exitosa hasta que se escriba directamente sobre la instancia principal  |  |
+
 
 El uso de Neo4j trae consigo ciertas desventajas como desventajas. Entre las ventajas estan: 
 
