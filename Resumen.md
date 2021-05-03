@@ -42,7 +42,7 @@ Permite distintas operaciones como:
 * Definir: constraints (restricciones), índices
 * Consultas
 
-### Tipos de datos
+### Tipos de datos dentro de Cypher
 
 | Básicos | De estructura |
 | -- | -- |
